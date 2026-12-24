@@ -1,0 +1,4 @@
+interface:
+  display_name: "小P数量关系"
+  short_description: "公务员考试数量关系、数字推理与选项反推的小P考场速解方法"
+  default_prompt: "使用 $xiaop-quantitative-reasoning 用普通人能掌握的考场捷径解答这道数量关系题，并优先结合选项快速判断。"

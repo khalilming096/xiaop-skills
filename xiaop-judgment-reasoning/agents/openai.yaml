@@ -1,0 +1,4 @@
+interface:
+  display_name: "小P判断推理"
+  short_description: "小P判断推理考场速解：识别题型、找破题口、结合选项快速排除"
+  default_prompt: "使用 $xiaop-judgment-reasoning 按小P老师的考场思路快速解答这道判断推理题。"

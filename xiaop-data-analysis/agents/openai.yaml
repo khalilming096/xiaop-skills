@@ -1,0 +1,4 @@
+interface:
+  display_name: "小P资料分析"
+  short_description: "用小P老师的先分析后计算体系快速解决公考资料分析题目"
+  default_prompt: "Use $xiaop-data-analysis to solve this 资料分析题 with the shortest safe exam method."
